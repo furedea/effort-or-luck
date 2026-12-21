@@ -12,11 +12,11 @@ importers:
         specifier: 7.0.1
         version: 7.0.1(@types/node@26.6.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(esbuild@0.28.2)(jiti@2.7.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(yaml@2.9.1)
       '@fontsource/biz-udpgothic':
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 5.3.1
+        version: 5.3.1
       '@fontsource/biz-udpmincho':
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 5.3.1
+        version: 5.3.1
       astro:
         specifier: 7.3.8
         version: 7.3.8(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
@@ -526,11 +526,11 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fontsource/biz-udpgothic@5.3.0':
-    resolution: {integrity: sha512-uBcdaC2/Bg7GEhzWSb2REs8azL1ys+KpI8TmPnJa2xtaD8DVMgsRbtIcEss8xjN5KRtp8E0+LFbG43FhkWZdPw==}
+  '@fontsource/biz-udpgothic@5.3.1':
+    resolution: {integrity: sha512-Qfsd4rL0pluMdbNMf/hgdosMi+QNnuwMQNuH323oi7n6v6uqJenD6dZ9F6rfd9B8ak/e2h3ocNqrE6nAu4iUcA==}
 
-  '@fontsource/biz-udpmincho@5.3.0':
-    resolution: {integrity: sha512-b4KPfzdFF4iEJss8S9nVZEvJS1eioAW9/RpYIOxjlJNW3tvJe7R2iWp4+ZGwL988Bu7q4OvfDfQz6AbioVovwg==}
+  '@fontsource/biz-udpmincho@5.3.1':
+    resolution: {integrity: sha512-C4iv/NSL9xCQ7p1kSxjR3yU5gSIuT9h77znX8qwGTxMWcKp7ic7yKUjx6NYkhESnZ4nsiFo6M06tIsCVXePcMQ==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -3100,9 +3100,9 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@fontsource/biz-udpgothic@5.3.0': {}
+  '@fontsource/biz-udpgothic@5.3.1': {}
 
-  '@fontsource/biz-udpmincho@5.3.0': {}
+  '@fontsource/biz-udpmincho@5.3.1': {}
 
   '@img/colour@1.1.0': {}
 
