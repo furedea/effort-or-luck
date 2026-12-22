@@ -2,7 +2,17 @@ name: Review gate
 
 on:
   pull_request:
-    types: [opened, reopened, synchronize, edited, labeled, unlabeled, ready_for_review, converted_to_draft]
+    types:
+      [
+        opened,
+        reopened,
+        synchronize,
+        edited,
+        labeled,
+        unlabeled,
+        ready_for_review,
+        converted_to_draft,
+      ]
   pull_request_review:
     types: [submitted, dismissed]
 
